@@ -151,7 +151,7 @@ After every merge to `main`, CI publishes the list to GitHub Pages at `servers.h
   "schema_version": 1,
   "updated_at": "2026-11-14T12:00:00Z",
   "source_commit": "<40 hex characters>",
-  "compatibility": { "luxon": ["v1.5"] },
+  "compatibility": { "luxon": ["v1.6.1"] },
   "status_url": "https://monitor.haulnet.cc/v1/status.json",
   "regions": [{ "id": "europe", "name": "Europe" }],
   "cities": [{ "id": "moscow", "name": "Moscow", "country": "RU", "region": "europe",
