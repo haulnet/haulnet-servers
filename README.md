@@ -174,6 +174,24 @@ After every merge to `main`, CI publishes the list to GitHub Pages at `servers.h
 - Version 1 may gain new optional fields; readers must ignore fields they do not know. A change that would
   break existing readers is published under a new path (`/v2/`) while `/v1/` keeps being updated.
 
+### Your own list
+
+A community can point the mod's `[Servers] RegistryUrl` at its own list in this format. It may be much shorter than
+the published list: cities are optional, and a server without a city is shown as a row of its own, named by its
+`display_name`. Servers that share a city listed under `cities` are shown as one row, as in the published list.
+
+```json
+{
+  "schema_version": 1,
+  "servers": [
+    { "id": "lounge", "display_name": "Semibot Lounge", "host": "play.example.org", "port": 27000, "status_port": 27080 }
+  ]
+}
+```
+
+Only `schema_version` and each server's `host` are required; `port` defaults to 27000 and `status_port` to 27080.
+Servers listed in this repository always have a city.
+
 ## Disclaimer
 
 Haulnet is an independent fan project. It is not affiliated with or endorsed by semiwork (developers of
