@@ -7,7 +7,8 @@ Live status: [servers.haulnet.cc](https://servers.haulnet.cc/).
 PC, on a Haulnet server or on any server by address. The servers listed here appear in the game as one row per city
 on the region page, such as *Europe [Moscow]*; Haulnet measures the ping, checks every server of the city and uses one
 that answers and runs a compatible version. Nobody needs to reach the host's PC, and a Haulnet server can stand in
-any city, close to its players.
+any city, close to its players. Like Photon's servers, it relays messages between the players; the game itself runs on
+the PC of the player who created the lobby.
 
 Players can [install Haulnet](https://haulnet.cc/docs/install/) through Thunderstore or GitHub Releases.
 
